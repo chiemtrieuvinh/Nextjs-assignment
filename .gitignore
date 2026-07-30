@@ -15,6 +15,9 @@
 .env*
 !.env.example
 
+# local project brief
+agent.md
+
 # logs
 *.log
 npm-debug.log*
